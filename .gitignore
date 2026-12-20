@@ -1,0 +1,8 @@
+.build/
+.dbg/
+.trae/
+dist/
+artifacts/
+/*.bin
+tools/.smoke-*-temp.mjs
+.DS_Store
