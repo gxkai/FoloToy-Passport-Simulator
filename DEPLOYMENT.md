@@ -29,6 +29,10 @@ HOST=0.0.0.0 PORT=4190 npm start
 
 The health check endpoint is `GET /healthz`.
 
+On Vercel, `vercel.json` applies the cross-origin embedder policy to the
+statically served WASM worker assets. The worker must receive this header
+because the application runs in a cross-origin isolated context.
+
 ## Runtime Logs
 
 The server writes one JSON object per line to standard output or standard
