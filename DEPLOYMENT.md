@@ -33,6 +33,9 @@ On Vercel, `vercel.json` applies the cross-origin embedder policy to the
 statically served WASM worker assets. The worker must receive this header
 because the application runs in a cross-origin isolated context.
 
+GitHub Pages serves `docs/index.html` as a redirect to the Vercel deployment;
+the simulator's server APIs and WebSocket bridge remain hosted on Vercel.
+
 ## Runtime Logs
 
 The server writes one JSON object per line to standard output or standard
