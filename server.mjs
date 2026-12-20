@@ -349,8 +349,10 @@ export function createAppServer(options = {}) {
   });
 }
 
+const server = createAppServer();
+export default server;
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const server = createAppServer();
   server.on("error", (error) => {
     defaultLogger.error("server_error", {
       host: HOST,
